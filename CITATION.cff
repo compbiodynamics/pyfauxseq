@@ -17,8 +17,8 @@ identifiers:
   - type: doi
     value: 10.5281/zenodo.23446233
     description: 'v0.1.0'
-repository-code: 'https://github.com/bharathananth/pyfauxseq'
-url: 'https://bharathananth.github.io/pyfauxseq/'
+repository-code: 'https://github.com/compbiodynamics/pyfauxseq'
+url: 'https://compbiodynamics.github.io/pyfauxseq/'
 abstract: >-
   This package can generate synthetic timeseries RNA-seq
   data with a fraction of rhythmic genes and empirical

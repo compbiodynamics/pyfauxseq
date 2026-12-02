@@ -1,7 +1,7 @@
 site_name: pyfauxseq
 site_description: A synthetic timeseries RNA-seq data generator
-repo_name: bharathananth/pyfauxseq
-repo_url: https://github.com/bharathananth/pyfauxseq
+repo_name: compbiodynamics/pyfauxseq
+repo_url: https://github.com/compbiodynamics/pyfauxseq
 copyright: 'Copyright &copy; Bharath Ananthasubramaniam 2026-present'
 theme:
   name: material
